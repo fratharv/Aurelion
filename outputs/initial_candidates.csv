@@ -1,0 +1,42 @@
+Candidate,Equation,Features,Number_of_Features,Train_Rows,Test_Rows,MSE
+Equation_037,(-0.000876 * MA_5) + (-0.046302 * Momentum_5) + (-0.001661 * Volume_Change) + (0.081289),"MA_5, Momentum_5, Volume_Change",3,72,18,0.00010348689309590506
+Equation_040,(-0.000935 * MA_10) + (-0.077510 * Momentum_5) + (-0.001711 * Volume_Change) + (0.086927),"MA_10, Momentum_5, Volume_Change",3,72,18,0.00010353316387241786
+Equation_034,(-0.000945 * MA_5) + (0.000127 * MA_10) + (-0.001652 * Volume_Change) + (0.076050),"MA_5, MA_10, Volume_Change",3,72,18,0.0001040527278801263
+Equation_015,(-0.000818 * MA_5) + (-0.001658 * Volume_Change) + (0.076140),"MA_5, Volume_Change",2,72,18,0.00010411109772286159
+Equation_036,(-0.000818 * MA_5) + (0.047345 * Volatility_5) + (-0.001679 * Volume_Change) + (0.075476),"MA_5, Volatility_5, Volume_Change",3,72,18,0.00010460590559609798
+Equation_018,(-0.000767 * MA_10) + (-0.001684 * Volume_Change) + (0.071528),"MA_10, Volume_Change",2,72,18,0.00010504777032085127
+Equation_039,(-0.000766 * MA_10) + (0.028998 * Volatility_5) + (-0.001697 * Volume_Change) + (0.071081),"MA_10, Volatility_5, Volume_Change",3,72,18,0.0001052724369205857
+Equation_025,(-0.126620 * Daily_Return) + (-0.000895 * MA_5) + (-0.001596 * Volume_Change) + (0.083129),"Daily_Return, MA_5, Volume_Change",3,72,18,0.00010828039179726335
+Equation_021,(-0.013208 * Momentum_5) + (-0.001501 * Volume_Change) + (-0.001511),"Momentum_5, Volume_Change",2,72,18,0.0001087104665635521
+Equation_006,(-0.001503 * Volume_Change) + (-0.001410),Volume_Change,1,72,18,0.00010897109327931632
+Equation_041,(0.054179 * Volatility_5) + (-0.013437 * Momentum_5) + (-0.001525 * Volume_Change) + (-0.002256),"Volatility_5, Momentum_5, Volume_Change",3,72,18,0.00010925778915435994
+Equation_020,(0.051221 * Volatility_5) + (-0.001526 * Volume_Change) + (-0.002113),"Volatility_5, Volume_Change",2,72,18,0.00010945456212131876
+Equation_028,(-0.129507 * Daily_Return) + (-0.000849 * MA_10) + (-0.001625 * Volume_Change) + (0.079034),"Daily_Return, MA_10, Volume_Change",3,72,18,0.00010959059166247651
+Equation_031,(-0.057503 * Daily_Return) + (-0.002331 * Momentum_5) + (-0.001468 * Volume_Change) + (-0.001552),"Daily_Return, Momentum_5, Volume_Change",3,72,18,0.0001108076179600014
+Equation_038,(-0.000913 * MA_10) + (-0.021578 * Volatility_5) + (-0.076350 * Momentum_5) + (0.084506),"MA_10, Volatility_5, Momentum_5",3,72,18,0.00011080823846146715
+Equation_011,(-0.059322 * Daily_Return) + (-0.001467 * Volume_Change) + (-0.001538),"Daily_Return, Volume_Change",2,72,18,0.00011091994887184098
+Equation_035,(-0.000860 * MA_5) + (-0.004346 * Volatility_5) + (-0.046091 * Momentum_5) + (0.079157),"MA_5, Volatility_5, Momentum_5",3,72,18,0.00011101280505588785
+Equation_014,(-0.000860 * MA_5) + (-0.046110 * Momentum_5) + (0.079096),"MA_5, Momentum_5",2,72,18,0.00011107482097235351
+Equation_017,(-0.000913 * MA_10) + (-0.076420 * Momentum_5) + (0.084173),"MA_10, Momentum_5",2,72,18,0.00011108352868994467
+Equation_030,(-0.058696 * Daily_Return) + (0.039510 * Volatility_5) + (-0.001485 * Volume_Change) + (-0.002079),"Daily_Return, Volatility_5, Volume_Change",3,72,18,0.00011128243245911498
+Equation_033,(0.000413 * MA_5) + (-0.001332 * MA_10) + (-0.089662 * Momentum_5) + (0.084799),"MA_5, MA_10, Momentum_5",3,72,18,0.00011133356667096891
+Equation_032,(-0.000993 * MA_5) + (0.000192 * MA_10) + (-0.009016 * Volatility_5) + (0.073979),"MA_5, MA_10, Volatility_5",3,72,18,0.00011198533119061709
+Equation_013,(-0.000802 * MA_5) + (-0.013935 * Volatility_5) + (0.074176),"MA_5, Volatility_5",2,72,18,0.00011208796503967075
+Equation_012,(-0.000996 * MA_5) + (0.000194 * MA_10) + (0.073846),"MA_5, MA_10",2,72,18,0.00011209694158835112
+Equation_002,(-0.000802 * MA_5) + (0.073972),MA_5,1,72,18,0.00011225388343053101
+Equation_016,(-0.000748 * MA_10) + (-0.032436 * Volatility_5) + (0.069551),"MA_10, Volatility_5",2,72,18,0.00011317470825471299
+Equation_003,(-0.000747 * MA_10) + (0.069029),MA_10,1,72,18,0.00011347622452402872
+Equation_027,(-0.096685 * Daily_Return) + (-0.000938 * MA_10) + (-0.059898 * Momentum_5) + (0.086568),"Daily_Return, MA_10, Momentum_5",3,72,18,0.00011377310827064699
+Equation_024,(-0.112987 * Daily_Return) + (-0.000904 * MA_5) + (-0.026393 * Momentum_5) + (0.083214),"Daily_Return, MA_5, Momentum_5",3,72,18,0.00011398977941045478
+Equation_023,(-0.132506 * Daily_Return) + (-0.000883 * MA_5) + (-0.037937 * Volatility_5) + (0.081925),"Daily_Return, MA_5, Volatility_5",3,72,18,0.00011474716485301831
+Equation_022,(-0.131457 * Daily_Return) + (-0.000938 * MA_5) + (0.000056 * MA_10) + (0.081276),"Daily_Return, MA_5, MA_10",3,72,18,0.00011512809601530617
+Equation_007,(-0.131925 * Daily_Return) + (-0.000882 * MA_5) + (0.081338),"Daily_Return, MA_5",2,72,18,0.00011520069326464118
+Equation_026,(-0.135557 * Daily_Return) + (-0.000835 * MA_10) + (-0.059264 * Volatility_5) + (0.077930),"Daily_Return, MA_10, Volatility_5",3,72,18,0.00011623868183512972
+Equation_019,(-0.001613 * Volatility_5) + (-0.013596 * Momentum_5) + (-0.002049),"Volatility_5, Momentum_5",2,72,18,0.00011662323035935422
+Equation_005,(-0.013603 * Momentum_5) + (-0.002072),Momentum_5,1,72,18,0.00011664222040665347
+Equation_008,(-0.134559 * Daily_Return) + (-0.000833 * MA_10) + (0.076919),"Daily_Return, MA_10",2,72,18,0.00011676983706415858
+Equation_004,(-0.004639 * Volatility_5) + (-0.001904),Volatility_5,1,72,18,0.00011700435208739209
+Equation_029,(-0.064214 * Daily_Return) + (-0.015508 * Volatility_5) + (-0.001380 * Momentum_5) + (-0.001888),"Daily_Return, Volatility_5, Momentum_5",3,72,18,0.00011829004332167518
+Equation_009,(-0.065296 * Daily_Return) + (-0.016004 * Volatility_5) + (-0.001872),"Daily_Return, Volatility_5",2,72,18,0.00011835619994980779
+Equation_010,(-0.063897 * Daily_Return) + (-0.001508 * Momentum_5) + (-0.002104),"Daily_Return, Momentum_5",2,72,18,0.00011845576585400386
+Equation_001,(-0.065072 * Daily_Return) + (-0.002094),Daily_Return,1,72,18,0.00011853280806611405
